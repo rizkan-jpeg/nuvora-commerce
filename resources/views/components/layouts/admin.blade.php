@@ -24,7 +24,8 @@
         ];
     @endphp
     <div class="lg:grid lg:grid-cols-[232px_1fr]">
-        <aside class="border-b border-line bg-ink text-paper lg:sticky lg:top-0 lg:h-screen lg:border-b-0">
+        <aside class="border-b border-line bg-ink text-paper lg:border-b-0">
+            <div class="lg:sticky lg:top-0">
             <div class="flex h-14 items-center justify-between px-5 lg:h-16">
                 <a href="{{ route('admin.dashboard') }}" class="text-[15px] font-semibold tracking-[0.3em]">NUVORA <span class="ml-1 text-[10px] tracking-[0.15em] text-paper/50">ADMIN</span></a>
                 <button type="button" class="p-2 lg:hidden" data-toggle="#admin-nav" aria-controls="admin-nav" aria-expanded="false"><span class="sr-only">Menu</span>
@@ -40,6 +41,7 @@
                     <form method="post" action="{{ route('logout') }}">@csrf<button class="w-full rounded-sm px-3 py-2 text-left text-paper/65 hover:text-paper">Sign out</button></form>
                 </div>
             </nav>
+            </div>
         </aside>
 
         <div class="min-w-0">
@@ -62,7 +64,7 @@
                 </div>
             @endif
 
-            <main class="p-5 sm:p-8">
+            <main class="min-w-0 overflow-x-clip p-5 sm:p-8">
                 {{ $slot }}
             </main>
         </div>

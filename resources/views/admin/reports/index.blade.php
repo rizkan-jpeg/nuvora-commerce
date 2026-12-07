@@ -20,7 +20,7 @@
         <x-admin.stat label="Discounts given" :value="$fmt($totals['discounts'])" :note="$totals['units'].' units sold'" />
     </div>
 
-    <section class="panel mt-6 p-5">
+    <section class="panel mt-6 min-w-0 p-5">
         <h2 class="mb-4 font-medium">Revenue per day · {{ $report->from->format('j M Y') }} – {{ $report->to->format('j M Y') }}</h2>
         <x-admin.bar-chart :days="$daily" />
     </section>

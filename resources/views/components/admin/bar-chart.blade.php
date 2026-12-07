@@ -17,9 +17,9 @@
             </div>
         @endforeach
     </div>
-    <div class="mt-2 flex gap-[3px] text-[10px] text-muted" aria-hidden="true">
+    <div class="mt-2 flex gap-[3px] overflow-hidden text-[10px] text-muted" aria-hidden="true">
         @foreach ($days as $i => $day)
-            <span class="flex-1 overflow-visible whitespace-nowrap">{{ $i % $every === 0 ? $day['label'] : '' }}</span>
+            <span class="w-0 flex-1 overflow-visible whitespace-nowrap">{{ $i % $every === 0 ? $day['label'] : '' }}</span>
         @endforeach
     </div>
     <details class="mt-3 text-[13px]">

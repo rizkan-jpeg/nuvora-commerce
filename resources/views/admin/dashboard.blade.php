@@ -10,7 +10,7 @@
     </div>
 
     <div class="mt-6 grid gap-6 xl:grid-cols-3">
-        <section class="panel p-5 xl:col-span-2" aria-labelledby="rev-heading">
+        <section class="panel min-w-0 p-5 xl:col-span-2" aria-labelledby="rev-heading">
             <div class="mb-4 flex items-center justify-between">
                 <h2 id="rev-heading" class="font-medium">Revenue per day</h2>
                 <a href="{{ route('admin.reports.index') }}" class="text-[13px] text-muted hover:text-ink">Full report →</a>
@@ -35,7 +35,7 @@
     </div>
 
     <div class="mt-6 grid gap-6 xl:grid-cols-3">
-        <section class="panel overflow-hidden xl:col-span-2" aria-labelledby="recent-heading">
+        <section class="panel min-w-0 overflow-hidden xl:col-span-2" aria-labelledby="recent-heading">
             <div class="flex items-center justify-between px-5 py-4">
                 <h2 id="recent-heading" class="font-medium">Recent orders</h2>
                 <a href="{{ route('admin.orders.index') }}" class="text-[13px] text-muted hover:text-ink">All orders →</a>
