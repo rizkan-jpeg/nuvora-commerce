@@ -125,7 +125,7 @@ erDiagram
 Requirements: PHP ≥ 8.3 with `pdo_mysql`, Composer 2, Node.js ≥ 20, and MySQL 8 or MariaDB ≥ 10.4.
 
 ```bash
-git clone https://github.com/<your-username>/nuvora-commerce.git
+git clone https://github.com/rizkan-jpeg/nuvora-commerce.git
 cd nuvora-commerce
 composer install
 cp .env.example .env
